@@ -88,25 +88,6 @@ R"===(
     "donate-level": 0,
     "donate-over-proxy": 0,
     "log-file": null,
-    "pools": [
-        {
-            "algo": null,
-            "coin": null,
-            "url": "donate.v2.xmrig.com:3333",
-            "user": "YOUR_WALLET_ADDRESS",
-            "pass": "x",
-            "rig-id": null,
-            "nicehash": false,
-            "keepalive": false,
-            "enabled": true,
-            "tls": false,
-            "tls-fingerprint": null,
-            "daemon": false,
-            "socks5": null,
-            "self-select": null,
-            "submit-to-origin": false
-        }
-    ],
     "print-time": 60,
     "health-print-time": 60,
     "dmi": true,

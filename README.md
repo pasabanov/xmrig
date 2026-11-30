@@ -25,7 +25,7 @@ The preferred way to configure the miner is the [JSON config file](https://xmrig
 * **[Workers](http://workers.xmrig.info)** helps manage your miners via HTTP API.
 
 ## Donations
-* Default donation 0% (0 minute in 100 minutes) can be increased via option `donate-level` or disabled in source code.
+* All donation-related code is removed.
 * XMR: `46qQHmfja8hbGQdGFMXktcQuLM6ytGWpuXBmnXGPNJ3YZMzGFw6Xte333BzKwviuYg9GcNV7ofLJQW22ULgkamFVJt3kNoH`
 
 ## Developers
