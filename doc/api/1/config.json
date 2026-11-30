@@ -12,7 +12,8 @@
     "colors": true,
     "cpu-affinity": null,
     "cpu-priority": null,
-    "donate-level": 5,
+    "donate-level": 0,
+    "donate-over-proxy": 0,
     "huge-pages": true,
     "hw-aes": null,
     "log-file": null,
@@ -20,7 +21,7 @@
     "pools": [
         {
             "url": "pool.monero.hashvault.pro:3333",
-            "user": "48edfHu7V9Z84YzzMa6fUueoELZ9ZRXq9VetWzYGzKt52XU5xvqgzYnDK9URnRoJMk1j8nLwEVsaSWJ4fhdUyZijBGUicoD",
+            "user": "46qQHmfja8hbGQdGFMXktcQuLM6ytGWpuXBmnXGPNJ3YZMzGFw6Xte333BzKwviuYg9GcNV7ofLJQW22ULgkamFVJt3kNoH",
             "pass": "x",
             "keepalive": false,
             "nicehash": false,
@@ -28,7 +29,7 @@
         },
         {
             "url": "pool.supportxmr.com:3333",
-            "user": "48edfHu7V9Z84YzzMa6fUueoELZ9ZRXq9VetWzYGzKt52XU5xvqgzYnDK9URnRoJMk1j8nLwEVsaSWJ4fhdUyZijBGUicoD",
+            "user": "46qQHmfja8hbGQdGFMXktcQuLM6ytGWpuXBmnXGPNJ3YZMzGFw6Xte333BzKwviuYg9GcNV7ofLJQW22ULgkamFVJt3kNoH",
             "pass": "x",
             "keepalive": false,
             "nicehash": false,
